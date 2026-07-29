@@ -1,0 +1,121 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f7f7f8;
+  color: #1a1a1a;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.produto {
+  width: 100%;
+  max-width: 780px;
+}
+
+.produto-card {
+  background: #ffffff;
+  border-radius: 16px;
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  box-shadow: 0 4px 24px rgba(0, 0, 0, 0.06);
+}
+
+.produto-imagem {
+  background: #f0f0f0;
+}
+
+.produto-imagem img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.produto-info {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.produto-categoria {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #888;
+}
+
+.produto-nome {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 4px;
+}
+
+.produto-descricao {
+  font-size: 14px;
+  line-height: 1.5;
+  color: #555;
+  margin-bottom: 16px;
+}
+
+.produto-preco {
+  margin-bottom: 24px;
+}
+
+.preco-valor {
+  font-size: 32px;
+  font-weight: 800;
+  display: block;
+}
+
+.preco-parcelas {
+  font-size: 13px;
+  color: #888;
+}
+
+.botao-comprar {
+  background: #00a868;
+  color: #ffffff;
+  border: none;
+  padding: 16px 24px;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.15s ease;
+}
+
+.botao-comprar:hover {
+  background: #00925a;
+}
+
+.botao-comprar:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.mensagem-erro {
+  color: #c0392b;
+  font-size: 13px;
+  margin-top: 10px;
+  min-height: 16px;
+}
+
+@media (max-width: 640px) {
+  .produto-card {
+    grid-template-columns: 1fr;
+  }
+
+  .produto-imagem {
+    aspect-ratio: 1 / 1;
+  }
+}
